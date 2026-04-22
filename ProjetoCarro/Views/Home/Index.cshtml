@@ -1,0 +1,40 @@
+﻿@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Página Principal";
+    ViewData["BodyClass"] = "home-page";
+}
+
+<div class="container-home">
+
+    <h1 class="title-main">Sistema de Gestão</h1>
+    <p class="subtitle-main">
+        Gerencie seus carros e fabricantes de forma simples e eficiente
+    </p>
+
+    <div class="cards-wrapper">
+
+        <!-- CARD FABRICANTES -->
+        <div class="card-home">
+            <h3>Fabricantes</h3>
+            <p>
+                Cadastre, edite e visualize todas as marcas disponíveis no sistema.
+            </p>
+            <a asp-controller="Fabricantes" asp-action="Index" class="btn btn-home">
+                Acessar
+            </a>
+        </div>
+
+        <!-- CARD CARROS -->
+        <div class="card-home">
+            <h3>Carros</h3>
+            <p>
+                Controle completo dos veículos cadastrados para venda ou consulta.
+            </p>
+            <a asp-controller="Carroes" asp-action="Index" class="btn btn-home">
+                Acessar
+            </a>
+        </div>
+
+    </div>
+
+</div>

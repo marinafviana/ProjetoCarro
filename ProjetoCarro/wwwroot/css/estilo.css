@@ -1,0 +1,93 @@
+﻿/* ===== FUNDO GERAL ===== */
+body.home-page {
+    background-color: #f4f6f9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== CONTAINER ===== */
+.container-home {
+    margin-top: 60px;
+    text-align: center;
+}
+
+/* ===== TÍTULO ===== */
+.title-main {
+    font-size: 2.4rem;
+    font-weight: 600;
+    color: #2c2c2c;
+    margin-bottom: 10px;
+}
+
+/* ===== SUBTÍTULO ===== */
+.subtitle-main {
+    font-size: 1.1rem;
+    color: #6c757d;
+    margin-bottom: 40px;
+}
+
+/* ===== GRID ===== */
+.cards-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+/* ===== CARD ===== */
+.card-home {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 30px;
+    text-align: left;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.25s ease;
+    border-left: 5px solid #dc3545; /* vermelho elegante */
+}
+
+/* ===== HOVER ===== */
+.card-home:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== TÍTULO DO CARD ===== */
+.card-home h3 {
+    font-size: 1.4rem;
+    color: #212529;
+    margin-bottom: 10px;
+}
+
+/* ===== TEXTO ===== */
+.card-home p {
+    color: #6c757d;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+/* ===== BOTÃO ===== */
+.btn-home {
+    background-color: #dc3545;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 0.95rem;
+    color: white;
+    transition: all 0.2s ease;
+}
+
+/* ===== HOVER BOTÃO ===== */
+.btn-home:hover {
+    background-color: #bb2d3b;
+    transform: scale(1.03);
+}
+
+/* ===== RESPONSIVO ===== */
+@media (max-width: 768px) {
+    .title-main {
+        font-size: 1.8rem;
+    }
+
+    .card-home {
+        padding: 20px;
+    }
+}
